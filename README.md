@@ -16,7 +16,7 @@
 I study computer science at Cairo University, with a focus on software engineering and a background in cybersecurity. I work in Java, TypeScript, C++ and Python. My project work so far has been backend: APIs, database models, and the tests around them.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0fa378cd-b202-4ee9-aff8-3d83a5761caa" alt="Welcome to my GitHub" width="100%">
+  <img src="https://github.com/user-attachments/assets/c30082e9-d891-4d63-aa88-eb06767bb422" alt="Welcome to my GitHub" width="100%">
 </p>
 
 ## Projects
