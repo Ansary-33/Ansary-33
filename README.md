@@ -36,6 +36,12 @@ A Java personal finance app built by a four-person team.
 - Documented the codebase with JavaDoc.
 - [Repository](https://github.com/abdo-amr74/SRS-Implementation-BudgetWise)
 
+### Audio Player
+
+A C++ audio player built by a three-person team.
+
+- [Repository](https://github.com/Longlivevetchoo/Audio-Player-Project)
+
 ## Security background
 
 PortSwigger Web Security Academy labs; Huawei Cybersecurity 4.0 (945/1000).
