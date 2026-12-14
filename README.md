@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5475c3d0-505e-40c7-bbf9-eca789e8cf0d" alt="Youssef Al Ansary, software engineering in Java, TypeScript, C++ and Python" width="100%">
+  <img src="https://github.com/user-attachments/assets/18368793-60c5-4c54-9e67-77edee8e17a7" alt="Youssef Al Ansary, software engineering in Java, TypeScript, C++ and Python" width="100%">
 </p>
 
 <p align="center">
