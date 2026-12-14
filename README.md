@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://github.com/user-attachments/assets/5475c3d0-505e-40c7-bbf9-eca789e8cf0d" alt="Youssef Al Ansary, software engineering in Java, TypeScript, C++ and Python" width="100%">
+</p>
+
+<p align="center">
   <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
@@ -10,6 +14,10 @@
 </p>
 
 I study computer science at Cairo University, with a focus on software engineering and a background in cybersecurity. I work in Java, TypeScript, C++ and Python. My project work so far has been backend: APIs, database models, and the tests around them.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0fa378cd-b202-4ee9-aff8-3d83a5761caa" alt="Welcome to my GitHub" width="100%">
+</p>
 
 ## Projects
 
