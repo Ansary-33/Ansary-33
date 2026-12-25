@@ -21,11 +21,11 @@ I study computer science at Cairo University, with a focus on software engineeri
 
 ## Projects
 
-### PayLink (project in progress)
+### PayLink
 
 An InstaPay-style payment system built by a team for a software engineering course, in TypeScript, NestJS, Prisma and PostgreSQL.
 
-- Delivered my assigned Phase 2 scope (biller catalog, fees and commissions, fraud checks) across 5 merged pull requests.
+- Delivered the Phase 2 scope (biller catalog, fees and commissions, fraud checks) across 5 merged pull requests.
 - 17 REST endpoints documented in Swagger, 7 Prisma models, and 87-100% line coverage on the three modules I built.
 
 ### BudgetWise
